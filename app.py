@@ -41,6 +41,14 @@ def show_results(passphrase):
         print("FAIL: Your passphrase contains too many repeated characters.")
     else:
         print("PASS: Your passphrase does not contain too many repeated characters.")
+def answer_question(text):
+    text = text.lower()
+    if "strong" in text:
+        print("A strong passphrase should be at least 15 characters long, avoid common passwords, and not contain too many repeated characters. Use the passphrase checker to test yours.")
+    elif "long" in text or "length" in text:
+        print("Longer passphrases are generally harder to guess or crack. Using several unrelated words can also make a passphrase easier to remember.")
+    else:
+        print("I can answer questions about passphrase strength and length. Try asking: Why is a long passphrase better?")
 while True:
     passphrase = getpass("Enter a practice passphrase or type quit: ").strip()
 
