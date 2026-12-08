@@ -1,92 +1,20 @@
 from getpass import getpass
+import csv
+def load_data(filename):
+    try:
+        with open(filename, "r") as file:
+            reader = csv.DictReader(file)
+            return list(reader)
+    except (OSError, csv.Error, UnicodeError):
+        print ("unable to load the CSV file.")
+        return []
 
-  # Common weak passwords
-weak_passwords = [
-    {"password": "123456"},
-    {"password": "admin"},
-    {"password": "12345678"},
-    {"password": "123456789"},
-    {"password": "1234"},
-    {"password": "12345"},
-    {"password": "password"},
-    {"password": "aa123456"},
-    {"password": "pass@123"},
-    {"password": "1234567890"},
-    {"password": "admin123"},
-    {"password": "123123"},
-    {"password": "1234567"},
-    {"password": "12345678910"},
-    {"password": "111111"},
-    {"password": "pass1111"},
-    {"password": "pass@1234"},
-    {"password": "pass@12345"},
-    {"password": "admin@123"},
-    {"password": "qwerty"},
-    {"password": "abc123"},
-    {"password": "1q2w3e4r"},
-    {"password": "asdfgh"},
-    {"password": "zxcvbnm"},
-    {"password": "654321"},
-    {"password": "iloveyou"},
-    {"password": "letmein"},
-    {"password": "football"},
-    {"password": "monkey"},
-    {"password": "dragon"},
-    {"password": "sunshine"},
-    {"password": "trustno1"},
-    {"password": "welcome"},
-    {"password": "login"},
-    {"password": "master"},
-    {"password": "shadow"},
-    {"password": "access"},
-    {"password": "flower"},
-    {"password": "princess"},
-    {"password": "baseball"},
-    {"password": "1qaz2wsx"},
-    {"password": "121212"},
-    {"password": "555555"},
-    {"password": "7777777"},
-    {"password": "666666"},
-    {"password": "password123"},
-    {"password": "qwerty123"},
-    {"password": "changeme"},
-    {"password": "000000"},
-    {"password": "aaaaaaaaaaaaaaa"}
-]
-
+weak_passwords = load_data("weak_passwords.csv")
 # Word list for the future passphrase generator
-words = [
-    {"word": "mountain"},
-    {"word": "ocean"},
-    {"word": "forest"},
-    {"word": "apple"},
-    {"word": "thunder"},
-    {"word": "river"},
-    {"word": "sunset"},
-    {"word": "cloud"},
-    {"word": "garden"},
-    {"word": "planet"},
-    {"word": "rocket"},
-    {"word": "tiger"},
-    {"word": "eagle"},
-    {"word": "pencil"},
-    {"word": "window"},
-    {"word": "coffee"},
-    {"word": "orange"},
-    {"word": "summer"},
-    {"word": "winter"},
-    {"word": "beach"},
-    {"word": "island"},
-    {"word": "bridge"},
-    {"word": "silver"},
-    {"word": "camera"},
-    {"word": "basket"},
-    {"word": "flower"},
-    {"word": "candle"},
-    {"word": "turtle"},
-    {"word": "meadow"},
-    {"word": "stone"} 
-    ]
+words = load_data("words.csv")
+if not weak_passwords or not words:
+    print("Unable to continue because the required CSV files are missing or empty.")
+    raise SystemExit
 
 def check_length(passphrase):
     return len(passphrase) >= 15
@@ -124,3 +52,4 @@ while True:
         continue
 
     show_results(passphrase) 
+    
