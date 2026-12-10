@@ -6,11 +6,11 @@ Nelsonville Senior Center - Cyber Safety Workshop
 The Passphrase Coach helps senior citizens practice creating stronger passwords. It checks passphrase strength, provides coaching tips, answers common password questions, and generates practice passphrase ideas. It does not save or display the passphrases users enter.
 
 ## How to Download and Run the Program
-1.Visit the project's GitHub page and download the v1.0 release.
-2,Right-click the downloaded ZIP file and select Extract All.
-3.Open the extracted folder containing app.py.
-4.Click the folder's address bar, type cmd, and press Enter.
-5.Type python app.py and press Enter.
+1.Visit the project's GitHub page and download the v1.0 release. 
+2,Right-click the downloaded ZIP file and select Extract All. 
+3.Open the extracted folder containing app.py. 
+4.Click the folder's address bar, type cmd, and press Enter. 
+5.Type python app.py and press Enter. 
 
 ## How to Use the Menu
 Enter a number from 1 to 4 to select an option.
