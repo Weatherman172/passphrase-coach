@@ -107,3 +107,8 @@ She did not report any confusion or difficulty using the menu.
 
 ### Changes Made
 No changes were needed based on her feedback.
+
+## Service Learning Reflection
+My Passphrase Coach project helps solve the problem of people using weak passwords that are easy for hackers to guess. Senior citizens can benefit from this program because they may not be familiar with current password security practices or know that their current passwords are not safe. The program helps users practice creating stronger passphrases, understand security risks, and learn how to better protect their online accounts. Senior centers and cybersecurity workshops could use this tool to educate their communities.
+
+Developing this project taught me the importance of making technology simple and easy to understand for people with limited technical experience. I tried to keep my grandparents in mind while making it because I know how much they struggle with technology. This project connects to real-world cybersecurity work because protecting accounts, educating users, testing software, and identifying security weaknesses are important responsibilities in the cybersecurity field.
